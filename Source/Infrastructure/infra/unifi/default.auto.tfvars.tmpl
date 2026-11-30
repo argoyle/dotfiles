@@ -1,0 +1,6 @@
+unifi_api_key               = {{ includeTemplate "protonPassField" (list "pass://Unbound Infrastructure/UniFi" "api_key") | trim | quote }}
+granvagen_wlan_passphrase   = {{ includeTemplate "protonPassField" (list "pass://Unbound Infrastructure/UniFi" "granvagen_wlan_passphrase") | trim | quote }}
+ottestala_wlan_passphrase   = {{ includeTemplate "protonPassField" (list "pass://Unbound Infrastructure/UniFi" "ottestala_wlan_passphrase") | trim | quote }}
+granvagen_duckdns_token     = {{ includeTemplate "protonPassField" (list "pass://Unbound Infrastructure/UniFi" "granvagen_duckdns_token") | trim | quote }}
+ottestala_duckdns_token     = {{ includeTemplate "protonPassField" (list "pass://Unbound Infrastructure/UniFi" "ottestala_duckdns_token") | trim | quote }}
+granvagen_tv_wg_private_key = {{ includeTemplate "protonPassField" (list "pass://Unbound Infrastructure/UniFi" "granvagen_tv_wg_private_key") | trim | quote }}
