@@ -1,0 +1,3 @@
+# auth.unbound.se. The key file is the terraform-joakim machine user's JSON key, kept outside chezmoi.
+zitadel_jwt_profile_file   = {{ joinPath .chezmoi.homeDir ".config/zitadel/terraform-joakim.json" | quote }}
+google_oauth_client_secret = {{ includeTemplate "protonPassField" (list "pass://Unbound Infrastructure/google" "clientSecret") | trim | quote }}
