@@ -1,4 +1,0 @@
-# k8s-rds-tunnel configuration
-# Format: cluster_name rds_host region [port]
-# Port defaults to 5432 if omitted
-
