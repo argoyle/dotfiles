@@ -45,7 +45,7 @@ The `Source/` directory mirrors `~/Source` and contains:
 - **CustomerProjects/**: Client project directories (GoodFeed, Intersolia, Keenfinity, LifeInside, Paidit, Sensapp, etc.)
 - **shiny/**: Microservices architecture with multiple Go services (accounting, authz, company, consumer, employee, invoice, notification, salary, time)
 - **dancefinder/**: Application with frontend
-- **Infrastructure/**: Terraform configurations for Auth0, AWS, CloudAMQP, GitLab
+- **Infrastructure/**: Terraform configurations for AWS, Frostmoln, Gitea, GitLab, UniFi and Zitadel
 - **Opzkit/**: CI/CD and infrastructure tooling
 - Each project typically has:
   - `.envrc` file for direnv automatic environment switching
