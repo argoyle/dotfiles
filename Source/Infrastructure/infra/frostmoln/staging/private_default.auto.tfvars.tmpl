@@ -1,0 +1,5 @@
+# Actalis ACME credentials for Staging's ClusterIssuer `actalis`.
+actalis_eab = {
+  key_id   = {{ includeTemplate "protonPassField" (list "pass://Unbound Infrastructure/actalis" "keyId") | trim | quote }}
+  hmac_key = {{ includeTemplate "protonPassField" (list "pass://Unbound Infrastructure/actalis" "hmacKey") | trim | quote }}
+}
