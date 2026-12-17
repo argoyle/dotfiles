@@ -9,6 +9,7 @@
 - Always use the latest versions of dependencies and docker images
 - We don't use docker buildx but build-tools
 - Always create a new branch for new work; never reuse merged branches
+- Always clean up after a PR is merged: remove its worktree (after checking it has no uncommitted changes), delete the local branch, and remove scratch files/resources created for it
 - Push to a feature branch and open PRs autonomously — do NOT ask for permission (correction 2026-10-17); the merge stays with the operator ("PRs are not merges")
 - Always explicitly specify `--context <context>` when running kubectl commands. Check `.buildtools.yaml` or `.envrc` for the expected context. Never rely on the default — it may point to production.
 - Go: always return empty slices (`[]`), never nil slices — nil serializes to JSON `null`
@@ -91,6 +92,11 @@ Key patterns (full reference: `~/.claude/linear-reference.md`):
 - Use `--description-file <path>` for markdown descriptions
 
 ## GitButler Workflow (when on gitbutler/workspace branch)
+
+**CORRECTED 2026-12-08 (operator): Frostmoln repositories do NOT use GitButler.** Do not
+reach for `but`, do not propose gitbutler/workspace branches or `but commit/push` for any
+Frostmoln repo — plain git + feature branches + PRs. The section below only applies to
+non-Frostmoln checkouts that are actually on a `gitbutler/workspace` branch.
 
 Use `but` CLI instead of git. Full reference: `~/.claude/gitbutler-reference.md`.
 
