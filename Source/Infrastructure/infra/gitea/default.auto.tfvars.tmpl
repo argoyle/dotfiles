@@ -1,5 +1,4 @@
 gitea_token           = {{ includeTemplate "protonPassField" (list "pass://Unbound Infrastructure/gitea" "Terraform") | trim | quote }}
-gitlab_token          = {{ includeTemplate "protonPassField" (list "pass://Personal/.auths" "GitlabTerraformToken") | trim | quote }}
 anthropic_api_key     = {{ includeTemplate "protonPassField" (list "pass://Unbound Infrastructure/gitea" "AnthropicApiKey") | trim | quote }}
 gitea_actions_token   = {{ includeTemplate "protonPassField" (list "pass://Unbound Infrastructure/gitea" "GiteaActionsToken") | trim | quote }}
 slack_url             = {{ includeTemplate "protonPassField" (list "pass://Unbound Infrastructure/slack" "gitea") | trim | quote }}
