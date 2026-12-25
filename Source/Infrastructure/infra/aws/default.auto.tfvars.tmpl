@@ -7,6 +7,6 @@ slack = {
   eventsourced = {{ includeTemplate "protonPassField" (list "pass://Unbound Infrastructure/slack" "eventsourced") | trim | quote }}
   angus        = {{ includeTemplate "protonPassField" (list "pass://Unbound Infrastructure/slack" "angus") | trim | quote }}
 }
-grafana_cloud_api_key          = {{ includeTemplate "protonPassField" (list "pass://Unbound Infrastructure/grafana-cloud" "terraform") | trim | quote }}
-grafana_oncall_token           = {{ includeTemplate "protonPassField" (list "pass://Unbound Infrastructure/grafana-cloud" "terraformOnCall") | trim | quote }}
-grafana_oncall_username        = "argoyle"
+grafana_cloud_api_key   = {{ includeTemplate "protonPassField" (list "pass://Unbound Infrastructure/grafana-cloud" "terraform") | trim | quote }}
+grafana_oncall_token    = {{ includeTemplate "protonPassField" (list "pass://Unbound Infrastructure/grafana-cloud" "terraformOnCall") | trim | quote }}
+grafana_oncall_username = "argoyle"
