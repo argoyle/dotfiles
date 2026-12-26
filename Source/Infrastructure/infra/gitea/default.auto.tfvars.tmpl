@@ -1,10 +1,11 @@
-gitea_token         = {{ includeTemplate "protonPassField" (list "pass://Unbound Infrastructure/gitea" "Terraform") | trim | quote }}
-anthropic_api_key   = {{ includeTemplate "protonPassField" (list "pass://Unbound Infrastructure/gitea" "AnthropicApiKey") | trim | quote }}
-gitea_actions_token = {{ includeTemplate "protonPassField" (list "pass://Unbound Infrastructure/gitea" "GiteaActionsToken") | trim | quote }}
-slack_url           = {{ includeTemplate "protonPassField" (list "pass://Unbound Infrastructure/slack" "gitea") | trim | quote }}
-zulip_url           = {{ includeTemplate "protonPassField" (list "pass://Unbound Infrastructure/Zulip Unbound" "gitea") | trim | quote }}
-schemas_api_key     = {{ includeTemplate "protonPassField" (list "pass://Unbound Infrastructure/gitea" "SchemasApiKey") | trim | quote }}
-acctest_token       = {{ includeTemplate "protonPassField" (list "pass://Unbound Infrastructure/gitea" "AcctestToken") | trim | quote }}
+gitea_token           = {{ includeTemplate "protonPassField" (list "pass://Unbound Infrastructure/gitea" "Terraform") | trim | quote }}
+anthropic_api_key     = {{ includeTemplate "protonPassField" (list "pass://Unbound Infrastructure/gitea" "AnthropicApiKey") | trim | quote }}
+gitea_actions_token   = {{ includeTemplate "protonPassField" (list "pass://Unbound Infrastructure/gitea" "GiteaActionsToken") | trim | quote }}
+slack_url             = {{ includeTemplate "protonPassField" (list "pass://Unbound Infrastructure/slack" "gitea") | trim | quote }}
+zulip_url             = {{ includeTemplate "protonPassField" (list "pass://Unbound Infrastructure/Zulip Unbound" "gitea") | trim | quote }}
+schemas_api_key       = {{ includeTemplate "protonPassField" (list "pass://Unbound Infrastructure/gitea" "SchemasApiKey") | trim | quote }}
+schemas_check_api_key = {{ includeTemplate "protonPassField" (list "pass://Unbound Infrastructure/gitea" "SchemasCheckApiKey") | trim | quote }}
+acctest_token         = {{ includeTemplate "protonPassField" (list "pass://Unbound Infrastructure/gitea" "AcctestToken") | trim | quote }}
 # BUILDTOOLS_CONTENT per organization: build and push only. Deploys go through
 # gitops-promote with BUILDTOOLS_FROSTMOLN_*, and gitea/buildtools.tf sets the registry.
 buildtools_shiny = <<-EOF
